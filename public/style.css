@@ -179,3 +179,9 @@ footer a:hover{color:var(--wine)}
 .review p::before{content:"\201C";display:block;font-size:90px;line-height:.6;color:var(--wine);font-style:normal;margin-bottom:10px}
 .review footer{border:0;padding:0;margin-top:18px;font-size:15px;color:var(--muted)}
 .review footer strong{color:var(--wine)}
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:56px;text-align:left}
+.rcard{margin:0;background:var(--cream);border-radius:24px;padding:30px;display:flex;flex-direction:column}
+.rcard .tag{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.rcard blockquote{margin:12px 0 18px;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.55;color:var(--ink)}
+.rcard figcaption{margin-top:auto;font-size:14px;color:var(--wine);font-weight:600}
+@media (max-width:900px){.reviews{grid-template-columns:1fr}}
