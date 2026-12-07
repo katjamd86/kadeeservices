@@ -8,9 +8,9 @@ Katja werkte jarenlang in de sales (B2B en B2C, afspraken maken en telefonische 
 - Virtual assistance & backoffice: inbox, agenda, administratie (Moneybird, Jortt), Notion, e-mailmarketing
 - AI-dashboards & automatisering: business-dashboards, koppelingen Shopify/bol.com/boekhouding/mail, automatische facturen en rapportages
 - Klantcontact & sales: klantenservice NL/EN/PL, tevredenheidsonderzoek, acquisitie
-- Voor webshops & bol.com-verkopers: klantvragen, listings, voorraad- en fulfilmentkoppelingen, verkoopdashboard
+- Voor webshops (Shopify) & bol.com-verkopers: klantvragen, listings, voorraad- en fulfilmentkoppelingen, verkoopdashboard
 - Voice-over: NL, EN, PL voor video, e-learning, podcast
-- Pools & AI-datawerk: vertalingen NL↔PL, transcripties, speech review
+- Pools & vertalingen: vertalingen NL↔PL, Pools klantcontact
 
 ## Pagina's
 - [Diensten](https://www.kadeeservices.nl/diensten)

@@ -95,7 +95,7 @@ section{padding:96px 0}
 .note p{color:var(--muted)}
 
 /* clients */
-.clients{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.clients{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:44px}
 .client{border-top:2px solid var(--wine);padding-top:22px}
 .client .tag{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
 .client h3{margin-top:8px}
@@ -185,3 +185,14 @@ footer a:hover{color:var(--wine)}
 .rcard blockquote{margin:12px 0 18px;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.55;color:var(--ink)}
 .rcard figcaption{margin-top:auto;font-size:14px;color:var(--wine);font-weight:600}
 @media (max-width:900px){.reviews{grid-template-columns:1fr}}
+.pain{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.pain-col{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:32px}
+.pain-col h3{font-size:14px;font-family:var(--sans);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pain-col ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pain-col li{padding-left:28px;position:relative;color:var(--muted)}
+.pain-col li::before{content:"\2715";position:absolute;left:0;color:var(--wine);font-size:14px;top:2px}
+.pain-col.good{background:var(--teal);border-color:var(--teal)}
+.pain-col.good h3{color:var(--sand)}
+.pain-col.good li{color:#e3efec}
+.pain-col.good li::before{content:"\2713";color:var(--sand)}
+@media (max-width:900px){.pain{grid-template-columns:1fr}}
