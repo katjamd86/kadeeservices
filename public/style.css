@@ -174,3 +174,8 @@ footer a:hover{color:var(--wine)}
 }
 .two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
 @media (max-width:900px){.two{grid-template-columns:1fr}}
+.review{margin:24px 0 0;padding:0}
+.review p{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.4vw,25px);line-height:1.55;color:var(--ink)}
+.review p::before{content:"\201C";display:block;font-size:90px;line-height:.6;color:var(--wine);font-style:normal;margin-bottom:10px}
+.review footer{border:0;padding:0;margin-top:18px;font-size:15px;color:var(--muted)}
+.review footer strong{color:var(--wine)}
