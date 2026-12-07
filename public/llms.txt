@@ -15,5 +15,6 @@ Katja werkte jarenlang in de sales (B2B en B2C, afspraken maken en telefonische 
 ## Pagina's
 - [Diensten](https://www.kadeeservices.nl/diensten)
 - [Over mij](https://www.kadeeservices.nl/over-mij)
+- [Reviews](https://www.kadeeservices.nl/reviews): ervaringen van klanten
 - [Tarieven](https://www.kadeeservices.nl/tarieven): uurtarief, maandpakketten en projecten, prijs op aanvraag
 - [Contact](https://www.kadeeservices.nl/contact): info@kadeeservices.nl
